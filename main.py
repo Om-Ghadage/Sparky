@@ -307,7 +307,7 @@ class SignalBridge(QObject):
 class PermissionDialog(QDialog):
     def __init__(self, results: dict, ignored_cycles: int, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("PurrClean — Bot's Catch")
+        self.setWindowTitle("Sparky — Bot's Catch")
         self.setWindowFlags(self.windowFlags() | Qt.WindowType.WindowStaysOnTopHint)
         self.resize(620, 440)
         self._syncing_selection = False
@@ -433,7 +433,7 @@ class PermissionDialog(QDialog):
         msg = f"Moved {deleted} item(s) safely to the Recycle Bin."
         if errors:
             msg += f"\n\nCould not remove {len(errors)} item(s) (in use or locked)."
-        QMessageBox.information(self, "PurrClean", msg)
+        QMessageBox.information(self, "Sparky", msg)
         self.accept()
 
 
@@ -755,7 +755,7 @@ class DesktopRobot(QWidget):
         p.end()
 
         self.tray = QSystemTrayIcon(QIcon(icon_pixmap), self)
-        self.tray.setToolTip("PurrClean — 360° Rocket Robot Cleaner")
+        self.tray.setToolTip("Sparky — 360° Rocket Robot Cleaner")
 
         menu = QMenu()
 
@@ -1454,7 +1454,7 @@ class DesktopRobot(QWidget):
             self.status_bubble = True
             self._set_robot_behavior("gesture", 3.5)
             self.tray.showMessage(
-                "PurrClean",
+                "Sparky",
                 f"Brought back {found_count} junk/duplicate/empty item(s). Click '!' to review!",
                 QSystemTrayIcon.MessageIcon.Information,
                 3500,
