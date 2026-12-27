@@ -21,6 +21,57 @@
 
 ---
 
+## What Makes Sparky Different?
+
+Most PC cleanup utilities are bloated, aggressive, or buried inside complex dashboards filled with upsell popups. Sparky takes the opposite approach:
+
+| Feature | Traditional PC Cleaners | Sparky |
+|---|---|---|
+| **User Experience** | Static tables, dashboard fatigue, annoying popups | Interactive desktop robot mascot that alerts you with a simple red **`!`** badge |
+| **Deletion Safety** | Often permanently deletes files (`Shift+Delete` style) | **100% Recycle Bin only** (`send2trash`) — restore anything anytime |
+| **Duplicate Detection** | Frequently compares filenames or rough sizes | Uses **SHA-256 content hashing** so renamed duplicates are still caught accurately |
+| **Cloud Safety** | May ignore or misread redirected folders | Built-in **OneDrive path resolution** (`Desktop`, `Documents`, `Downloads`) |
+| **Privacy & Bloat** | Background telemetry, ads, or account sign-ups | **100% offline, local-only, zero ads, and open source (MIT License)** |
+
+---
+
+## Problems Sparky Solves That Existing Tools Often Miss
+
+1. **Fear of Accidental Deletion:** Many people avoid junk cleaners because they don't trust a script not to wipe an important project file. Sparky always shows a transparent **Bot's Catch** checklist with exact file tags and sends approved items strictly to the Windows Recycle Bin.
+2. **Hidden Empty Clutter (`[EMP]`):** Standard cleaners mostly chase browser caches and skip empty 0-byte files and leftover empty folders that clutter `Downloads`, `Desktop`, and `Documents`. Sparky explicitly flags and filters these with the **`[EMP]`** tag.
+3. **Renamed Duplicates (`[DUP]`):** Files downloaded twice often get renamed (`report (1).pdf`, `report-final.pdf`). Sparky hashes file contents using SHA-256 to catch exact duplicates regardless of filename—and shows which original file each duplicate matches.
+4. **Silent Clutter Build-up:** Instead of forcing you to remember to open a heavy utility once a month, Sparky lives quietly on your desktop and gently flags clutter as it builds up.
+
+---
+
+## How Sparky Saves You Time & Cost
+
+### Time Saved
+- **No manual hunting:** Automatically scans `Downloads`, `Desktop`, `Documents` (including OneDrive paths), and `%TEMP%` in one click via **Scout Now** (`S` button) or automatic background checks.
+- **Instant filtering:** Search, review, and bulk-select (`Select All`) inside the **Bot's Catch** window in seconds instead of digging through nested folders manually.
+- **Zero setup for users:** Distributed as a standalone Windows `.exe`—just extract and run, no Python installation or complex configuration wizard required.
+
+### Cost Saved
+- **Free & open source:** No monthly subscriptions, no "Pro version required to actually delete files" paywalls, and no paid antivirus bundles.
+- **Zero cloud or server bills:** Everything runs locally on your PC's CPU and disk—no external APIs or paid storage tiers.
+- **Extends existing storage:** Reclaiming space wasted by forgotten `%TEMP%` files (older than 7 days), exact duplicates, and empty junk helps delay the need to buy extra SSD space or upgraded cloud storage.
+
+---
+
+## Features
+
+- **Animated Robot Mascot:** Sparky walks, flies with rocket boosters, tracks your cursor, reacts to drags/throws, and notifies you with a red **`!`** badge when junk is found.
+- **Safe Scanning:** Scans your user directories (`Downloads`, `Desktop`, `Documents`, including OneDrive-redirected paths) and `%TEMP%`.
+- **Smart Tagging:**
+  - **`[TEMP]`** — Temporary files older than 7 days.
+  - **`[DUP]`** — Duplicate files detected using SHA-256 content hashing (shows which original file it matches).
+  - **`[EMP]`** — Empty (0-byte) files and empty folders.
+- **Review Before Cleanup:** Opens a checklist dialog with search, **Select All**, and per-item checkboxes so you always stay in control.
+- **Recycle Bin Only:** Uses `send2trash` so deleted items can be restored from the Windows Recycle Bin anytime.
+- **100% Local & Private:** No internet connection, no telemetry, and no cloud uploads.
+
+---
+
 ## How It Works
 
 ### 1. Safe Scan Roots & Exclusions
